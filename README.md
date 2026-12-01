@@ -5,6 +5,7 @@
 **A production-grade security gateway for [Model Context Protocol (MCP)](https://modelcontextprotocol.io) servers.**
 
 [![CI](https://github.com/Yoosuf01/mcpguard/actions/workflows/ci.yml/badge.svg)](https://github.com/Yoosuf01/mcpguard/actions)
+[![E2E Acceptance](https://github.com/Yoosuf01/mcpguard-e2e/actions/workflows/e2e.yml/badge.svg)](https://github.com/Yoosuf01/mcpguard-e2e/actions/workflows/e2e.yml)
 [![Release](https://img.shields.io/github/v/release/Yoosuf01/mcpguard?color=238636)](https://github.com/Yoosuf01/mcpguard/releases/latest)
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE)
 [![Go Version](https://img.shields.io/badge/go-1.26%2B-00ADD8?logo=go)](https://go.dev)
@@ -124,6 +125,7 @@ Point your MCP client at the gateway (`examples/cursor/mcp.json`):
 - **Zoho CRM Scoped MCP Example:** [`examples/zoho-crm-mcp-server`](examples/zoho-crm-mcp-server)
 - **Kubernetes Helm Chart:** [`deploy/helm/mcpguard`](deploy/helm/mcpguard) · [`deploy/docker-compose.yaml`](deploy/docker-compose.yaml)
 - **Security Docs:** [`docs/threat-model.md`](docs/threat-model.md) · [`docs/policy-reference.md`](docs/policy-reference.md)
+- **End-to-End Acceptance Suite:** [`Yoosuf01/mcpguard-e2e`](https://github.com/Yoosuf01/mcpguard-e2e) — decoupled Robot Framework + Playwright (`robotframework-browser`) suite validating MCP auth/discovery/DLP/SSRF policies, Sentinel Console UI, and one-time HITL approvals with Allure & JUnit/Xray XML reports.
 
 ### Mint a dev JWT
 
