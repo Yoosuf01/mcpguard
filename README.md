@@ -34,6 +34,13 @@ MCPGuard sits between your AI agents and their MCP tool servers, enforcing
 | Unreviewed sensitive actions | Human-in-the-loop (HITL) approval workflow |
 | Unaudited calls | Append-only JSON audit log + X-Request-ID correlation |
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/flow-dark.svg">
+    <img src="docs/assets/flow-light.svg" width="840" alt="Agent tool calls pass through MCPGuard and are allowed, held for human approval or blocked">
+  </picture>
+</p>
+
 ## Architecture
 
 ```
